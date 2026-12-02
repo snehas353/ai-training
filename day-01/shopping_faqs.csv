@@ -1,0 +1,16 @@
+faq_id,category,question,answer
+FAQ1,Delivery,How long does delivery take?,Standard delivery usually takes 3-5 business days.
+FAQ2,Delivery,Can I track my order?,"Yes, you can track your order from the My Orders section."
+FAQ3,Delivery,Do you offer express delivery?,"Yes, express delivery is available for selected locations."
+FAQ4,Delivery,Do you deliver on weekends?,Weekend delivery is available in selected locations.
+FAQ5,Delivery,What happens if my order is delayed?,Contact customer support for assistance with delayed orders.
+FAQ6,Returns,Can I return a product?,Eligible products can be returned within 7 days of delivery.
+FAQ7,Returns,How do I request a return?,"Visit My Orders, select the product, and click Request Return."
+FAQ8,Returns,Can I exchange a product?,Exchanges are available for selected products.
+FAQ9,Refunds,How long does a refund take?,Refunds usually take 5-7 business days after approval.
+FAQ10,Refunds,Where will I receive my refund?,Refunds are generally credited to the original payment method.
+FAQ11,Refunds,How can I check my refund status?,Check your refund status in the My Orders section.
+FAQ12,Payments,What payment methods are accepted?,"We accept credit cards, debit cards, UPI, and net banking."
+FAQ13,Payments,Is cash on delivery available?,Cash on delivery is available for selected locations and products.
+FAQ14,Cancellation,Can I cancel my order?,You can cancel your order before it is shipped.
+FAQ15,Cancellation,How do I cancel an order?,"Go to My Orders, select your order, and click Cancel Order."
